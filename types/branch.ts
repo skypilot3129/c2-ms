@@ -57,6 +57,7 @@ export type AppModule =
     | 'payroll'
     | 'clients'
     | 'operations'
+    | 'hitung_bawang'
     | 'fleets'
     | 'manifest'
     | 'label_resi'
@@ -68,12 +69,12 @@ export type AppModule =
 export const BRANCH_MODULES: Record<Branch, AppModule[]> = {
     surabaya: [
         'attendance', 'finance', 'scan_dhs', 'transactions', 'volume_calculator',
-        'voyages', 'employees', 'payroll', 'clients', 'operations', 'fleets',
+        'voyages', 'employees', 'payroll', 'clients', 'operations', 'hitung_bawang', 'fleets',
         'manifest', 'label_resi', 'dokumen_legal', 'invoice_aml', 'slip_skk', 'marketing_dashboard'
     ],
     bandung: [
         'attendance', 'finance', 'scan_dhs', 'transactions', 'volume_calculator',
-        'voyages', 'employees', 'payroll', 'clients', 'operations', 'fleets',
+        'voyages', 'employees', 'payroll', 'clients', 'operations', 'hitung_bawang', 'fleets',
         'manifest', 'label_resi', 'dokumen_legal', 'invoice_aml', 'slip_skk', 'marketing_dashboard'
     ],
     makassar: [
@@ -85,7 +86,8 @@ export const BRANCH_MODULES: Record<Branch, AppModule[]> = {
         'voyages',
         'employees',
         'payroll',
-        'clients' // Enabled per user request
+        'clients',
+        'hitung_bawang' // Enabled per user request
     ]
 };
 
